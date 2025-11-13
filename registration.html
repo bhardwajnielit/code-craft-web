@@ -1,0 +1,49 @@
+<html>
+<head>
+	<meta charset="UTF-8">
+    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+<title>Registration</title>
+</head>
+<body>
+<header>
+ <h1> Registration </h1>
+</header>
+<nav>
+	<ul type="none">
+		<li> <a href="index.html">Home</a></li>
+		<li> <a href="about.html">About</a></li>
+		<li> <a href="contact.html">Contact</a></li>
+		<li> <a href="registration.html">Registration</a></li>
+		<li> <a href="login.html">Login</a></li>
+	</ul>
+</nav>
+
+<section id="registration">
+	Register here and get access to exclusive sports news and many more content.
+</section>
+<section id="registrationform">
+<form action="submit_registration.html">
+	<h1> Registration Form </h2>
+	
+	<br><label for="fname"> First Name: </label><br>
+	<input type="text" id="fname" name="fname" placeholder="Enter Your First Name" maxlength=20 size=30 title="Enter your First Name"><br>
+
+	<br><label for="fname"> Last Name: </label><br>
+	<input type="text" id="fname" name="fname" placeholder="Enter Your Last Name" maxlength=20 size=30 title="Enter your Last Name"><br>
+
+	<br><label for="email"> Email: </label><br>
+	<input type="email" id="email" name="email" placeholder="Enter your Email" title="Enter your Email"> <br>	
+
+	<br><label for="pass"> Password: </label><br>
+	<input type="password" id="pass" name="pass" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters" placeholder="Minimum 8 characters"><br>
+	
+	<br><label for="confirmpass"> Confirm Password: </label> <br>
+	<input type="password" id="confirmpass" name="confirmpass" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Confirm your Password"> <br>
+
+	<br><input type="submit" value="Register"><br>
+
+</form>
+</section>	
+</body>
+</html>
